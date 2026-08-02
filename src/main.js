@@ -75,7 +75,7 @@ export const CLOTHING_PRODUCTS = [
   }
 ];
 
-let currentPortal = 'retail'; // 'retail' or 'wholesale'
+let currentPortal = 'retail';
 let cartItems = [];
 let appliedDiscount = 0;
 
@@ -337,7 +337,7 @@ function initCartEngine() {
       });
       summary += `\nTotal Amount: ${totalText}\nStore Address: Bada Bazar, Dibai, Bulandshahr - 202393`;
 
-      window.open(`https://wa.me/919876543210?text=${encodeURIComponent(summary)}`, '_blank');
+      window.open(`https://wa.me/917505225338?text=${encodeURIComponent(summary)}`, '_blank');
       if (cartDrawer) cartDrawer.style.display = 'none';
       showToast('Opening WhatsApp to send order summary...');
     };
@@ -438,7 +438,7 @@ function initWholesaleBookingModal() {
       if (modal) modal.style.display = 'none';
 
       const msg = `Namaste Suman Saree Wale (Dibai)! I want to book a Wholesale Bulk Appointment:\n\nName: ${name}\nFirm/Shop: ${firm || 'N/A'}\nCity: ${city || 'N/A'}\nMobile: ${phone}\nCategory Required: ${category}`;
-      window.open(`https://wa.me/919876543210?text=${encodeURIComponent(msg)}`, '_blank');
+      window.open(`https://wa.me/917505225338?text=${encodeURIComponent(msg)}`, '_blank');
 
       showToast(`Wholesale Appointment booked for ${name}! Opening WhatsApp...`);
     };

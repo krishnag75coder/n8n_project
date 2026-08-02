@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Suman Saree Wale - Bada Bazar Dibai | Retail & Wholesale Clothing</title>
+  <meta name="description" content="Suman Saree Wale, Bada Bazar, Dibai, Bulandshahr - Banarasi Sarees, Designer Suits, Lehengas, Shirts & Pants. Retail Showroom & B2B Wholesale Supply." />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <script type="module" crossorigin src="/assets/index-mZpZQ4_P.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-B0F4Evki.css">
+</head>
+<body>
+
+  <!-- Top Portal Switcher Bar -->
+  <div class="top-portal-switcher">
+    <div class="portal-switcher-inner">
+      <div style="font-size: 0.8rem; font-weight: 700; color: var(--ss-gold-bright);">
+        <i class="fa-solid fa-store"></i> SUMAN SAREE WALE (Bada Bazar Dibai)
+      </div>
+      <div class="portal-toggle-group">
+        <button class="portal-toggle-btn active" id="btn-portal-retail">
+          <i class="fa-solid fa-bag-shopping"></i> 🛍️ Retail Showroom
+        </button>
+        <button class="portal-toggle-btn" id="btn-portal-wholesale">
+          <i class="fa-solid fa-boxes-packing"></i> 📦 Wholesale & Bulk Portal
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="app-header">
+    <div class="brand-container">
+      <div class="brand-logo">
+        <i class="fa-solid fa-shirt"></i>
+      </div>
+      <div>
+        <div class="brand-title" id="header-brand-title">SUMAN SAREE WALE</div>
+        <div class="brand-subtitle">
+          <i class="fa-solid fa-location-dot"></i> Bada Bazar, Dibai, Bulandshahr - 202393
+        </div>
+      </div>
+    </div>
+
+    <div class="header-actions">
+      <!-- Direct WhatsApp Contact Button -->
+      <a href="https://wa.me/919876543210" target="_blank" class="btn-whatsapp-header">
+        <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+      </a>
+
+      <!-- Video Call Shopping / Wholesale Appointment Button -->
+      <button class="btn-video-shopping" id="btn-header-appointment">
+        <i class="fa-solid fa-calendar-check"></i> Book Appointment
+      </button>
+
+      <!-- Cart Button with Counter Badge -->
+      <button class="cart-icon-btn" id="btn-open-cart" title="Shopping Bag">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <div class="cart-badge" id="cart-badge-count">0</div>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main App Container -->
+  <main class="app-container">
+    <div style="width: 100%; display: flex; flex-direction: column;">
+      
+      <!-- PORTAL 1: RETAIL SHOWROOM -->
+      <div class="portal-view active" id="view-retail-portal">
+        <!-- Storefront Hero Banner -->
+        <div class="store-banner">
+          <div class="banner-content">
+            <div class="banner-tag">✨ Dibai's #1 Retail Saree & Fashion Showroom</div>
+            <h1 class="banner-title">Suman Saree Wale (Retail)</h1>
+            <p class="banner-desc">Exclusive Retail Collection of Banarasi Silk Sarees, Designer Suits, Partywear Lehengas, and Branded Gents Pants & Shirts. Single-piece shopping with fast home delivery or showroom pickup!</p>
+            <div class="address-badge">
+              <i class="fa-solid fa-store" style="color: var(--ss-gold);"></i> Bada Bazar, Dibai, Bulandshahr - 202393 | 📞 +91 98765 43210
+            </div>
+          </div>
+        </div>
+
+        <!-- Search & Price Range Filter Bar -->
+        <div class="filter-bar-container">
+          <div class="search-input-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="Search Banarasi saree, Punjabi suit, Linen shirt, Pants..." id="retail-search-input" />
+          </div>
+
+          <div style="display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;">
+            <select class="filter-select" id="retail-price-filter">
+              <option value="all">Filter by Price: All Prices</option>
+              <option value="under1000">Under ₹1,000</option>
+              <option value="1000to2500">₹1,000 - ₹2,500</option>
+              <option value="above2500">Above ₹2,500</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div style="display: flex; gap: 0.75rem; margin-bottom: 1.25rem; flex-wrap: wrap;">
+          <button class="tab-btn active retail-category-btn" data-category="all">All Collections</button>
+          <button class="tab-btn retail-category-btn" data-category="saree">🥻 Designer Sarees</button>
+          <button class="tab-btn retail-category-btn" data-category="suit">👗 Suits & Kurti</button>
+          <button class="tab-btn retail-category-btn" data-category="gents">👔 Gents Pants & Shirts</button>
+          <button class="tab-btn retail-category-btn" data-category="lehenga">✨ Lehengas</button>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="products-grid" id="retail-products-grid">
+          <!-- Render Retail Products -->
+        </div>
+      </div>
+
+      <!-- PORTAL 2: WHOLESALE & BULK PORTAL -->
+      <div class="portal-view" id="view-wholesale-portal" style="display: none;">
+        <!-- Wholesale B2B Banner -->
+        <div class="store-banner" style="background: linear-gradient(90deg, rgba(74, 4, 4, 0.9) 0%, rgba(26, 14, 18, 0.95) 100%), url('https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=1600&auto=format&fit=crop&q=80') center/cover; border: 2px solid var(--ss-gold);">
+          <div class="banner-content">
+            <div class="banner-tag" style="background: rgba(212, 175, 55, 0.3);">📦 B2B Wholesale & Bulk Supply Portal</div>
+            <h1 class="banner-title">Suman Saree Wale (Wholesale)</h1>
+            <p class="banner-desc">Direct Factory & Manufacturer Prices for Garment Shopkeepers, Retail Dealers, Resellers, and Wedding Bulk Buyers. Save up to 45% on bulk orders with direct Dibai showroom pickup or All-India transport delivery!</p>
+            <div style="display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 1rem;">
+              <button class="btn-checkout-wa" id="btn-open-bulk-appointment" style="font-size: 0.9rem; padding: 0.7rem 1.2rem;">
+                <i class="fa-solid fa-calendar-plus"></i> Book Wholesale Showroom Visit / Video Call
+              </button>
+              <a href="https://wa.me/919876543210?text=Namaste!%20I%20am%20a%20Wholesale%20Buyer.%20Please%20send%20B2B%20Catalog." target="_blank" class="btn-whatsapp-header" style="font-size: 0.9rem; padding: 0.7rem 1.2rem;">
+                <i class="fa-brands fa-whatsapp"></i> Request Wholesale Price List (PDF)
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wholesale Category Tabs -->
+        <div style="display: flex; gap: 0.75rem; margin-bottom: 1.25rem; flex-wrap: wrap;">
+          <button class="tab-btn active wholesale-category-btn" data-category="all">All Wholesale Items</button>
+          <button class="tab-btn wholesale-category-btn" data-category="saree">🥻 Wholesale Sarees (MOQ 10)</button>
+          <button class="tab-btn wholesale-category-btn" data-category="suit">👗 Wholesale Suits (MOQ 10)</button>
+          <button class="tab-btn wholesale-category-btn" data-category="gents">👔 Gents Shirt & Pant Bundles (MOQ 15)</button>
+          <button class="tab-btn wholesale-category-btn" data-category="lehenga">✨ Bridal Lehengas Bulk (MOQ 5)</button>
+        </div>
+
+        <!-- Wholesale Product Grid -->
+        <div class="products-grid" id="wholesale-products-grid">
+          <!-- Render Wholesale Products -->
+        </div>
+      </div>
+
+      <!-- Customer Reviews & Testimonials Section -->
+      <section class="reviews-section" style="margin-top: 2rem;">
+        <h2 style="font-family: 'Cinzel', serif; font-size: 1.5rem; color: var(--ss-gold-bright); display: flex; align-items: center; gap: 0.6rem;">
+          <i class="fa-solid fa-star" style="color: var(--ss-gold);"></i> Customer & Wholesale Dealer Reviews
+        </h2>
+        <p style="font-size: 0.875rem; color: var(--ss-text-secondary); margin-top: 0.3rem;">Trusted by over 15,000+ retail families & 250+ wholesale resellers across UP & Delhi NCR.</p>
+
+        <div class="reviews-grid">
+          <div class="review-card">
+            <div class="stars-row"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <div style="font-size: 0.9rem; font-weight: 700; color: #fff;">"Best Wholesale Saree Prices in Bulandshahr!"</div>
+            <div style="font-size: 0.825rem; color: var(--ss-text-secondary);">Mera garment shop Khurja me hai. Suman Saree Wale se 50 Banarasi sarees bulk rate me le gaya. Margin bohot accha milta hai!</div>
+            <div style="font-size: 0.75rem; color: var(--ss-gold); margin-top: 0.3rem;">— Rakesh Agarwal (Shopkeeper, Khurja)</div>
+          </div>
+
+          <div class="review-card">
+            <div class="stars-row"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <div style="font-size: 0.9rem; font-weight: 700; color: #fff;">"Retail Saree & Gents Fitting Top Class"</div>
+            <div style="font-size: 0.825rem; color: var(--ss-text-secondary);">Maine beti ki shaadi ke saree aur gents shirts Bada Bazar Dibai showroom se liye. Quality royal hai!</div>
+            <div style="font-size: 0.75rem; color: var(--ss-gold); margin-top: 0.3rem;">— Smt. Sunita Sharma (Bada Bazar Dibai)</div>
+          </div>
+
+          <div class="review-card">
+            <div class="stars-row"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <div style="font-size: 0.9rem; font-weight: 700; color: #fff;">"Bulk Appointment Booking is Seamless"</div>
+            <div style="font-size: 0.825rem; color: var(--ss-text-secondary);">Online appointment book karke Dibai showroom visit kiya. Staff ne live saree stock dikhaya aur transport se dispatch karva diya.</div>
+            <div style="font-size: 0.75rem; color: var(--ss-gold); margin-top: 0.3rem;">— Manoj Gupta (Reseller, Aligarh)</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Store Info Card -->
+      <section class="store-info-section">
+        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem;">
+          <div>
+            <h3 style="font-family: 'Cinzel', serif; font-size: 1.25rem; color: var(--ss-gold-bright);">Visit Suman Saree Wale Showroom</h3>
+            <p style="font-size: 0.875rem; color: var(--ss-text-secondary); margin-top: 0.25rem;">📍 Bada Bazar, Dibai, Bulandshahr - 202393 (Near PNB Bank Branch)</p>
+            <p style="font-size: 0.85rem; color: var(--ss-text-muted); margin-top: 0.2rem;">⏰ Open 7 Days: 9:00 AM to 9:00 PM | 📞 Helpline: +91 98765 43210</p>
+          </div>
+          <a href="https://wa.me/919876543210" target="_blank" class="btn-whatsapp-header" style="font-size: 0.95rem; padding: 0.75rem 1.25rem;">
+            <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+          </a>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- SHOPPING CART DRAWER OVERLAY -->
+  <div class="cart-drawer-overlay" id="cart-drawer" style="display: none;">
+    <div class="cart-drawer">
+      <div class="cart-header">
+        <div style="font-size: 1.1rem; font-weight: 700; color: var(--ss-gold-bright);"><i class="fa-solid fa-bag-shopping"></i> Shopping Bag</div>
+        <button class="tab-btn" id="btn-close-cart" style="padding: 0.4rem; font-size: 1.2rem;"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <div class="cart-items-list" id="cart-items-container">
+        <!-- Render Cart Items -->
+      </div>
+
+      <div class="cart-footer">
+        <div style="display: flex; gap: 0.5rem;">
+          <input type="text" class="chat-input-field" placeholder="Promo code (e.g. FESTIVE10)" id="cart-promo-input" style="border-radius: 8px;" />
+          <button class="tab-btn" id="btn-apply-promo" style="border: 1px solid var(--ss-gold); color: var(--ss-gold-bright);">Apply</button>
+        </div>
+
+        <div style="display: flex; justify-content: space-between; font-size: 1.1rem; font-weight: 800; color: #fff;">
+          <span>Total Amount:</span>
+          <span style="color: var(--ss-gold-bright);" id="cart-total-price">₹0</span>
+        </div>
+
+        <button class="btn-checkout-wa" id="btn-checkout-whatsapp">
+          <i class="fa-brands fa-whatsapp"></i> Confirm & Order via WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOOK WHOLESALE / BULK APPOINTMENT MODAL -->
+  <div class="call-modal-overlay" id="wholesale-booking-modal" style="display: none;">
+    <div class="call-modal-card" style="width: 540px;">
+      <h2 style="font-family: 'Cinzel', serif; color: var(--ss-gold-bright); margin-bottom: 0.3rem;"><i class="fa-solid fa-boxes-packing"></i> Book Wholesale / Bulk Appointment</h2>
+      <p style="font-size: 0.85rem; color: var(--ss-text-secondary); text-align: center; margin-bottom: 1.25rem;">For Shopkeepers, Resellers & Wedding Buyers. Book an in-store wholesale visit to Bada Bazar Dibai or a B2B Video Call!</p>
+
+      <div style="display: flex; flex-direction: column; gap: 0.85rem; width: 100%; text-align: left; margin-bottom: 1.5rem;">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem;">
+          <div>
+            <label style="font-size: 0.8rem; color: var(--ss-gold);">Contact Person Name *</label>
+            <input type="text" class="chat-input-field" placeholder="Full name..." id="wb-name-input" style="border-radius: 8px; width: 100%; margin-top: 0.2rem;" />
+          </div>
+          <div>
+            <label style="font-size: 0.8rem; color: var(--ss-gold);">Shop / Business Name</label>
+            <input type="text" class="chat-input-field" placeholder="Firm or Shop name..." id="wb-firm-input" style="border-radius: 8px; width: 100%; margin-top: 0.2rem;" />
+          </div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem;">
+          <div>
+            <label style="font-size: 0.8rem; color: var(--ss-gold);">WhatsApp Mobile Number *</label>
+            <input type="text" class="chat-input-field" placeholder="+91 Number..." id="wb-phone-input" style="border-radius: 8px; width: 100%; margin-top: 0.2rem;" />
+          </div>
+          <div>
+            <label style="font-size: 0.8rem; color: var(--ss-gold);">City / Town</label>
+            <input type="text" class="chat-input-field" placeholder="e.g. Aligarh, Khurja..." id="wb-city-input" style="border-radius: 8px; width: 100%; margin-top: 0.2rem;" />
+          </div>
+        </div>
+
+        <div>
+          <label style="font-size: 0.8rem; color: var(--ss-gold);">Wholesale Category & Expected Quantity</label>
+          <select class="filter-select" id="wb-category-select" style="width: 100%; margin-top: 0.2rem;">
+            <option value="Banarasi Silk Sarees (Bulk 20+ Pcs)">Banarasi Silk Sarees (Bulk 20+ Pcs)</option>
+            <option value="Designer Suits Lot (Bulk 30+ Pcs)">Designer Suits Lot (Bulk 30+ Pcs)</option>
+            <option value="Gents Shirts & Pants Bundles (Bulk 50+ Pcs)">Gents Shirts & Pants Bundles (Bulk 50+ Pcs)</option>
+            <option value="Bridal Lehengas Set (Bulk 5+ Pcs)">Bridal Lehengas Set (Bulk 5+ Pcs)</option>
+            <option value="Complete Showroom Stock Setup">Complete Showroom Stock Setup</option>
+          </select>
+        </div>
+      </div>
+
+      <div style="display: flex; gap: 0.75rem; width: 100%;">
+        <button class="tab-btn" id="btn-cancel-wb-booking" style="flex: 1; justify-content: center; border: 1px solid var(--ss-card-border);">Cancel</button>
+        <button class="btn-checkout-wa" id="btn-confirm-wb-booking" style="flex: 1; justify-content: center; font-size: 0.875rem; padding: 0.6rem;">Book Wholesale Appointment</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRODUCT QUICK VIEW MODAL -->
+  <div class="call-modal-overlay" id="quick-view-modal" style="display: none;">
+    <div class="call-modal-card" style="width: 520px; align-items: flex-start; text-align: left;">
+      <div style="display: flex; justify-content: space-between; width: 100%; border-bottom: 1px solid var(--ss-card-border); padding-bottom: 0.75rem; margin-bottom: 1rem;">
+        <div style="font-size: 1.1rem; font-weight: 700; color: var(--ss-gold-bright);" id="qv-title">Banarasi Silk Saree</div>
+        <button class="tab-btn" id="btn-close-qv" style="padding: 0.2rem; font-size: 1.2rem;"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <div style="display: flex; gap: 1rem; margin-bottom: 1rem;">
+        <img src="" alt="" id="qv-img" style="width: 140px; height: 160px; object-fit: cover; border-radius: 12px; border: 1px solid var(--ss-gold);" />
+        <div>
+          <div style="font-size: 1.3rem; font-weight: 800; color: var(--ss-gold-bright);" id="qv-price">₹2,499</div>
+          <div style="font-size: 0.85rem; color: var(--ss-text-secondary); margin-top: 0.4rem;" id="qv-desc">Pure Kanjivaram zari silk saree</div>
+          <div style="font-size: 0.8rem; color: var(--ss-gold); margin-top: 0.6rem; font-weight: 600;" id="qv-details">
+            ✓ Saree Length: 6.3 Mtr (with blouse piece)<br/>
+            ✓ Fabric: 100% Pure Tested Silk & Gold Zari<br/>
+            ✓ Location: Suman Saree Wale, Bada Bazar Dibai
+          </div>
+        </div>
+      </div>
+
+      <button class="btn-add-cart" id="qv-add-cart-btn" style="width: 100%; justify-content: center; padding: 0.8rem; font-size: 0.95rem;">
+        <i class="fa-solid fa-bag-shopping"></i> Add to Shopping Bag
+      </button>
+    </div>
+  </div>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <div class="floating-wa-widget">
+    <a href="https://wa.me/919876543210" target="_blank" class="floating-wa-btn" title="Chat on WhatsApp">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <div class="toast-container" id="toast-container"></div>
+
+</body>
+</html>
